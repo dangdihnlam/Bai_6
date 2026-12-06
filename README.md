@@ -26,9 +26,12 @@ Viết chương trình định nghĩa các biến cho số tiền mỗi lần th
 
  Bước / Công việc / Dòng code / Lệnh 
 
-  B1 : Khai báo biến payAmount, payPeriods,annualPay  20 - 22  int payAmount = 2200, payPeriods = 26, annualPay; 
+  B1 : Khai báo biến payAmount, payPeriods,annualPay  20 - 22  int payAmount = 2200, payPeriods = 26, annualPay;
+  
   B2 : Gán giá trị cho payAmount, payPeriods ( 20 - 21)  payAmount = 2200, payPeriods = 26 (gán ngay khi khai báo) 
+  
   B3:  Tính tổng thanh toán hàng năm, lưu vào annualPay  24  annualPay = payAmount * payPeriods;
+  
   B4:  Hiển thị annualPay ra màn hình  26  cout << ... << annualPay << ...; 
 
 Biến annualPay chỉ khai báo ở B1 và được gán giá trị ở B3, đúng theo yêu cầu "lưu kết quả vào trong biến annualPay".
