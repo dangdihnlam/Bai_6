@@ -36,7 +36,7 @@ Viết chương trình định nghĩa các biến cho số tiền mỗi lần th
 
 Biến annualPay chỉ khai báo ở B1 và được gán giá trị ở B3, đúng theo yêu cầu "lưu kết quả vào trong biến annualPay".
 
-### Mã nguồn (tuan01/annualPay.cpp)
+### Mã nguồn 
 
 
 #include <iostream>
