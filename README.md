@@ -85,7 +85,7 @@ Màn hình hiển thị:
 
 Tổng thanh toán hàng năm là: 57200 USD
 ## Tuan 2 - Chuong trinh tinh so cay nho trong mot hang
-- Ma nguon C++: C2B24.cpp
+- Ma nguon C++: C2B2.cpp
 - Bai toan: cho chieu dai hang R, khoang khong gian moi cum cuoi tru E
   va khoang cach giua cac day leo S (don vi feet). Tinh so cay nho V:
   V = (R - 2*E) / S
@@ -133,7 +133,7 @@ Tính tay: (100 - 2 × 5) / 3 = 90 / 3 = 30 cây.
 
 ### Noi dung nop
 
-- C2B24.cpp: ma nguon C++
+- C2B2.cpp: ma nguon C++
 - Bai nop tuan 2 (IPO, luu do, bang test) o thu muc tuan02
 
 
